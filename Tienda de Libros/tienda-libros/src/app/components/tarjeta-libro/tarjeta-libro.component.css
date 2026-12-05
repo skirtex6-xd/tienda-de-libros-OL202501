@@ -1,0 +1,10 @@
+:host { display: flex; }
+article { display: flex; flex-direction: column; flex: 1; padding: 1.2rem; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px #0002; }
+.cubierta { display: grid; place-items: center; height: 200px; margin-bottom: 1rem; padding: 1rem; border-left: 8px solid #0004; border-radius: 4px 8px 8px 4px; color: #fff; font: bold 1.3rem Georgia, serif; text-align: center; }
+.etiqueta { font-size: .8rem; text-transform: uppercase; color: #8a4a10; }
+article:hover { box-shadow: 0 8px 20px #0003; }
+h2 { margin: 0; font-size: 1.1rem; }
+.autor { color: #666; }
+.precio { margin-top: auto; font-size: 1.3rem; font-weight: bold; color: #1f3a5f; }
+button { padding: .6rem; border: 0; border-radius: 6px; background: #e07a1f; color: #111; font-weight: bold; cursor: pointer; }
+button:hover { background: #f08d35; }

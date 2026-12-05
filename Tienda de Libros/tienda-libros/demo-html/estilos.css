@@ -1,0 +1,14 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f1ea; color: #222; }
+header { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #1f3a5f; color: #fff; }
+h1 { margin: 0; font-size: 1.5rem; }
+.carrito { display: flex; gap: 1rem; align-items: center; }
+button { cursor: pointer; padding: .3rem .8rem; }
+article { display: flex; flex-direction: column; flex: 1; padding: 1.2rem; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px #0002; }
+h2 { margin: 0; font-size: 1.1rem; }
+.autor { color: #666; }
+.precio { margin-top: auto; font-size: 1.3rem; font-weight: bold; color: #1f3a5f; }
+button { padding: .6rem; border: 0; border-radius: 6px; background: #e07a1f; color: #111; font-weight: bold; cursor: pointer; }
+button:hover { background: #f08d35; }
+main { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.2rem; }
+article button { width: 100%; }

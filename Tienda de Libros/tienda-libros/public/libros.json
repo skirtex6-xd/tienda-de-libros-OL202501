@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "precio": 18.5,
+    "categoria": "Novela",
+    "color": "#2f6b4f"
+  },
+  {
+    "id": 2,
+    "nombre": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "precio": 22.0,
+    "categoria": "Clásico",
+    "color": "#8a3b2e"
+  },
+  {
+    "id": 3,
+    "nombre": "Cuentos de barro",
+    "autor": "Salarrué",
+    "precio": 12.75,
+    "categoria": "Cuento",
+    "color": "#9a6a12"
+  },
+  {
+    "id": 4,
+    "nombre": "Rayuela",
+    "autor": "Julio Cortázar",
+    "precio": 16.9,
+    "categoria": "Novela",
+    "color": "#2b4a7a"
+  },
+  {
+    "id": 5,
+    "nombre": "La casa de los espíritus",
+    "autor": "Isabel Allende",
+    "precio": 15.25,
+    "categoria": "Novela",
+    "color": "#6d3b6e"
+  },
+  {
+    "id": 6,
+    "nombre": "Pedro Páramo",
+    "autor": "Juan Rulfo",
+    "precio": 11.0,
+    "categoria": "Novela",
+    "color": "#4a4f57"
+  }
+]

@@ -1,0 +1,31 @@
+<header>
+  <span class="marca">Tienda de Libros</span>
+  <button type="button" (click)="carrito.abierto.set(!carrito.abierto())" [attr.aria-expanded]="carrito.abierto()">
+    Carrito <span class="insignia">{{ carrito.cantidad() }}</span>
+  </button>
+</header>
+
+@if (carrito.abierto()) {
+  <aside aria-label="Carrito de compras">
+    <div class="fila">
+      <h2>Tu carrito</h2>
+      <button type="button" (click)="carrito.abierto.set(false)">Cerrar</button>
+    </div>
+    @for (item of carrito.items(); track item.libro.id) {
+      <div class="fila item">
+        <div>
+          <strong>{{ item.libro.nombre }}</strong><br>
+          {{ item.unidades }} x {{ item.libro.precio | currency: 'USD' }}
+        </div>
+        <div class="controles">
+          <button type="button" aria-label="Quitar uno" (click)="carrito.quitar(item.libro.id)">−</button>
+          <button type="button" aria-label="Agregar uno" (click)="carrito.agregar(item.libro)">+</button>
+        </div>
+      </div>
+    } @empty {
+      <p>Tu carrito está vacío.</p>
+    }
+    <p class="fila total"><span>Total</span><strong>{{ carrito.total() | currency: 'USD' }}</strong></p>
+    <button type="button" (click)="carrito.vaciar()" [disabled]="carrito.cantidad() === 0">Vaciar carrito</button>
+  </aside>
+}

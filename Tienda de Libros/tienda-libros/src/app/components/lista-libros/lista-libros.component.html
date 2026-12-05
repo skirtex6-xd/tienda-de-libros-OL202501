@@ -1,0 +1,25 @@
+<section class="portada">
+  <h1>Tu próxima historia empieza aquí</h1>
+  <p>Literatura salvadoreña, latinoamericana y universal.</p>
+  <input type="search" placeholder="Buscar por título o autor" aria-label="Buscar libros" (input)="buscar($event)">
+</section>
+
+<main>
+  <nav aria-label="Categorías">
+    @for (c of categorias(); track c) {
+      <button type="button" [class.activa]="c === categoria()" (click)="categoria.set(c)">{{ c }}</button>
+    }
+  </nav>
+  @if (error()) {
+    <p role="alert">{{ error() }}</p>
+  }
+  <section class="rejilla">
+    @for (libro of filtrados(); track libro.id) {
+      <app-tarjeta-libro [libro]="libro" (agregar)="agregarAlCarrito($event)" />
+    } @empty {
+      <p>No hay libros para mostrar.</p>
+    }
+  </section>
+</main>
+
+<footer>Tienda de Libros · José Manuel Orantes Lazo · OL202501</footer>

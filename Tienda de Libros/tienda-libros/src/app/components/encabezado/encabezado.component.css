@@ -1,0 +1,10 @@
+header { position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #14253d; color: #fff; }
+.marca { font: bold 1.4rem Georgia, serif; }
+button { cursor: pointer; padding: .45rem .9rem; border: 1px solid #c9ced6; border-radius: 6px; background: #fff; color: #14253d; }
+button:disabled { opacity: .5; cursor: default; }
+.insignia { display: inline-block; min-width: 1.5rem; margin-left: .4rem; border-radius: 99px; background: #e07a1f; font-weight: bold; }
+aside { position: fixed; z-index: 3; top: 0; right: 0; bottom: 0; width: min(360px, 100%); box-sizing: border-box; overflow-y: auto; padding: 1.2rem; background: #fff; box-shadow: -4px 0 20px #0003; }
+.fila { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.item { padding: .8rem 0; border-bottom: 1px solid #eee; }
+.controles { display: flex; gap: .4rem; }
+.total { font-size: 1.2rem; }

@@ -1,0 +1,8 @@
+<article>
+  <div class="cubierta" [style.background]="libro().color" aria-hidden="true">{{ libro().nombre }}</div>
+  <span class="etiqueta">{{ libro().categoria }}</span>
+  <h2>{{ libro().nombre }}</h2>
+  <p class="autor">{{ libro().autor }}</p>
+  <p class="precio">{{ libro().precio | currency: 'USD' }}</p>
+  <button type="button" (click)="agregar.emit(libro())">Agregar al carrito</button>
+</article>
